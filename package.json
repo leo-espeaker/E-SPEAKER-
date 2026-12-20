@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "description": "E Speaker \u2014 synchronized multi-device speaker rooms. Create a room, share the 6-digit code, every phone plays the same song at the same time.",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "main": "server.js",
+  "name": "e-speaker",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "1.0.0"
+}
